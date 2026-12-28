@@ -1,0 +1,6 @@
+{
+  // maptokyo.com の配信設定。中身（public/）は site.py が作る。直接直さない
+  "name": "maptokyo",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "not_found_handling": "404-page" }
+}
