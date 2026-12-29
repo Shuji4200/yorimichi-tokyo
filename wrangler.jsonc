@@ -1,9 +1,13 @@
 {
   // maptokyo.com の配信設定。中身（public/）は site.py が作る。直接直さない
   "name": "maptokyo",
+  "main": "worker.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": false,
   "preview_urls": false,
   "routes": [{ "pattern": "maptokyo.com", "custom_domain": true }, { "pattern": "www.maptokyo.com", "custom_domain": true }],
-  "assets": { "directory": "./public", "not_found_handling": "404-page" }
+  // /api/ だけ worker.js が答える。ほかのページは今までどおりファイルをそのまま出す
+  "assets": { "directory": "./public", "binding": "ASSETS", "not_found_handling": "404-page", "run_worker_first": ["/api/*"] },
+  "durable_objects": { "bindings": [{ "name": "LIKES", "class_name": "Likes" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Likes"] }]
 }
