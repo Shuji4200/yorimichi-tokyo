@@ -3616,7 +3616,7 @@ const row=({s,a})=>`<li data-a="${a.id}" data-s="${esc(s.name)}"><div class="im"
 /* Googleマップの一覧: 選んだ場所を右の地図に出す */
 let MP='';
 const mbox=s=>`${LIVE?`<iframe referrerpolicy="strict-origin-when-cross-origin" title="Google Maps: ${esc(nm(s))}" src="${mapsrc(s)}"></iframe>`:''}<div class="btn" data-a="${SP.find(x=>x.s===s).a.id}" data-s="${esc(s.name)}"><a class="rb" data-t="map" href="${map(s)}">${X().om}</a><a class="pill" href="${url(s)}">${nm(s)}</a></div>`;
-const mapv=R=>{const L0=R.slice(0,shown),c=(L0.find(x=>x.s.name===MP)||L0[0]).s;MP=c.name;return `${LIVE?`<p class="note" style="margin-bottom:10px">${X().pm}</p>`:''}<div class="mpv"><ul>${L0.map(({s,a})=>`<li><button data-mp="${esc(s.name)}" aria-pressed="${s===c}">${nm(s)}<small>${T().k[a.kind]} / ${T().a[s.area]}</small></button></li>`).join('')}</ul><div class="mb" id="mb">${mbox(c)}</div></div>`};
+const mapv=R=>{const L0=R.slice(0,shown),c=(L0.find(x=>x.s.name===MP)||L0[0]).s;MP=c.name;return `${LIVE?`<p class="note" style="margin-bottom:10px">${X().pm}</p>`:''}<div class="mpv"><ul>${L0.map(({s,a})=>`<li><button data-mp="${esc(s.name)}" aria-pressed="${s===c}">${nm(s)}<small>${T().k[a.kind]} / ${T().a[s.area]}</small></button></li>`).join('')}</ul><div class="mb" id="mbx">${mbox(c)}</div></div>`};
 /* InstagramとTikTokの一覧 */
 let SN=6;
 const snsv=(R,v)=>{const Y=LIVE?R.filter(({s})=>PV[s.name]?.[v]):[],Z=R.filter(x=>!Y.includes(x)),f=s=>{const p=PV[s.name];return v==='ig'?`<iframe loading="lazy" scrolling="no" title="Instagram @${p.ig}" src="https://www.instagram.com/${p.ig}/embed/?cr=1&v=14&wp=326"></iframe>`:`<iframe loading="lazy" allow="fullscreen; encrypted-media" title="TikTok @${p.tt[0]}" src="https://www.tiktok.com/player/v1/${p.tt[1]}?rel=0"></iframe>`};
@@ -3726,7 +3726,7 @@ if(b=q('[data-l]')){const l=b.dataset.l;try{localStorage.setItem('yt-lang',l)}ca
 if(b=q('[data-hz]')){HZ=+b.dataset.hz;draw();return}
 if(q('#mores')){SN+=6;draw();return}
 if(q('[data-now]')){const f=Object.fromEntries(new URLSearchParams(location.hash.split('/')[1]||''));shown=18;location.hash=go({...f,p:page,o:f.o?'':1});return}
-if(b=q('[data-mp]')){MP=b.dataset.mp;document.querySelectorAll('[data-mp]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('mb').innerHTML=mbox(SP.find(x=>x.s.name===MP).s);return}
+if(b=q('[data-mp]')){MP=b.dataset.mp;document.querySelectorAll('[data-mp]').forEach(x=>x.setAttribute('aria-pressed',x===b));const m=$('mbx');m.innerHTML=mbox(SP.find(x=>x.s.name===MP).s);const y=m.getBoundingClientRect(),h=$('hd').getBoundingClientRect().bottom;if(y.top<h||y.top>innerHeight-200)scrollTo({top:scrollY+y.top-h-12,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
 if(b=q('[data-pn]')){PN=b.dataset.pn;$('pm').innerHTML=pinm(page);real();document.querySelectorAll('#pc [data-a]').forEach(e=>seen.observe(e));[...document.querySelectorAll('[data-pn]')].find(e=>e.dataset.pn===PN).focus({preventScroll:true});$('pc').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
 if(b=q('[data-pg]')){PG0=b.dataset.pg;const g=AG[page],ok=n=>!PG0||MG.find(m=>m[0]===PG0)[1].includes(SP.find(x=>x.s.name===n).a.kind);if(!ok(PN))PN=g.pins.find(p=>ok(p[0]))[0];$('pm').innerHTML=pinm(page);real();document.querySelector(`[data-pg="${PG0}"]`).focus({preventScroll:true});return}
 if(q('#more')){const n=shown;shown+=18;draw();document.querySelectorAll('.rw h3 a,.gl .c3 h3 a,[data-mp]')[n]?.focus();return}
