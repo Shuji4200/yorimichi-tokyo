@@ -2425,14 +2425,16 @@ const LIVE=true,MAPKEY='',PV={
   "tt": [
    "nom_life",
    "7167559927089728814"
-  ]
+  ],
+  "fl": "omoideyokocho"
  },
  "浅草寺": {
   "ig": "sensouji_official",
   "tt": [
    "anjeezyalmighty",
    "7174898306202602795"
-  ]
+  ],
+  "fb": "syoukanzeon"
  },
  "チームラボプラネッツ TOKYO": {
   "ig": "teamlab.planets",
@@ -2446,7 +2448,8 @@ const LIVE=true,MAPKEY='',PV={
   "tt": [
    "pedrowhy10",
    "7478378931305843998"
-  ]
+  ],
+  "fb": "100090930758250"
  },
  "SHIBUYA SKY": {
   "tt": [
@@ -2497,7 +2500,8 @@ const LIVE=true,MAPKEY='',PV={
   "tt": [
    "thattravelguy_",
    "7426358991040695584"
-  ]
+  ],
+  "fb": "tokyotower.official"
  },
  "チームラボボーダレス": {
   "ig": "teamlab_borderless",
@@ -2545,7 +2549,8 @@ const LIVE=true,MAPKEY='',PV={
   "tt": [
    "lyiuvih",
    "7454649215696882961"
-  ]
+  ],
+  "fb": "fuglencoffeeTokyo"
  },
  "カヤバ珈琲": {
   "ig": "kayabacoffee",
@@ -2566,7 +2571,8 @@ const LIVE=true,MAPKEY='',PV={
   ]
  },
  "すみだ北斎美術館": {
-  "ig": "hokusai_museum"
+  "ig": "hokusai_museum",
+  "fb": "THE.SUMIDA.HOKUSAI.MUSEUM"
  },
  "釜浅商店": {
   "ig": "kamaasa_tokyo",
@@ -2616,10 +2622,12 @@ const LIVE=true,MAPKEY='',PV={
   "tt": [
    "sakuraisama_hungry",
    "7231476331886808328"
-  ]
+  ],
+  "fl": "tsurutontan"
  },
  "つるとんたん 新宿店": {
-  "ig": "tsurutontan_official"
+  "ig": "tsurutontan_official",
+  "fl": "tsurutontan"
  },
  "ダイソー マロニエゲート銀座店": {
   "ig": "daiso_official",
@@ -2704,7 +2712,8 @@ const LIVE=true,MAPKEY='',PV={
    "otakuintokyo",
    "7273072227875097863"
   ],
-  "ig": "animate_jp"
+  "ig": "animate_jp",
+  "fb": "animateintlen"
  },
  "東京都庁 展望室": {
   "tt": [
@@ -2751,7 +2760,8 @@ const LIVE=true,MAPKEY='',PV={
   "tt": [
    "freddy.eats.world",
    "7530666678338817298"
-  ]
+  ],
+  "fb": "kappabashi.dougugai"
  },
  "Nintendo TOKYO": {
   "tt": [
@@ -2768,10 +2778,12 @@ const LIVE=true,MAPKEY='',PV={
   "ig": "shinjukugyoen_info"
  },
  "焼肉ライク 渋谷宇田川町店": {
-  "ig": "yakiniku_like"
+  "ig": "yakiniku_like",
+  "fl": "yaki29like"
  },
  "浅草演芸ホール": {
-  "ig": "asakusa_engei_hall"
+  "ig": "asakusa_engei_hall",
+  "fb": "asakusaengei"
  },
  "すみだ江戸切子館": {
   "ig": "sumida_edokirikokan",
@@ -3045,7 +3057,8 @@ const LIVE=true,MAPKEY='',PV={
   "tt": [
    "fumi_zekkei",
    "7436329150174006529"
-  ]
+  ],
+  "fl": "YEBISUGARDENPLACE"
  },
  "皇居東御苑": {
   "ig": "kunaicho_jp",
@@ -3204,7 +3217,8 @@ const LIVE=true,MAPKEY='',PV={
   "ig": "ginzabairinginza"
  },
  "中村藤吉本店 銀座店": {
-  "ig": "nakamura_tokichi_official"
+  "ig": "nakamura_tokichi_official",
+  "fl": "nakamuratokichihonten"
  },
  "ノーガホテル 秋葉原 東京": {
   "ig": "nohgahotel.akihabara",
@@ -3235,10 +3249,12 @@ const LIVE=true,MAPKEY='',PV={
   "tt": [
    "musashihamono",
    "7649307706616057108"
-  ]
+  ],
+  "fl": "musashiknife"
  },
  "實光刃物 かっぱ橋店": {
-  "ig": "jikkocutlery_sakai"
+  "ig": "jikkocutlery_sakai",
+  "fb": "jikkohamono"
  },
  "HUB 新宿靖国通り店": {
   "ig": "pubhub82"
@@ -3335,7 +3351,8 @@ const LIVE=true,MAPKEY='',PV={
   "ig": "vegan_izakaya_masaka"
  },
  "Falafel Brothers 渋谷PARCO店": {
-  "ig": "falafelbrotherstokyo"
+  "ig": "falafelbrotherstokyo",
+  "fb": "FALAFELBROTHERSTOKYO"
  },
  "きづなすし 新宿歌舞伎町店": {
   "ig": "sfp_kizunasushi_official"
@@ -3372,7 +3389,8 @@ const LIVE=true,MAPKEY='',PV={
   "tt": [
    "jamthehousnail2",
    "7453096764250344712"
-  ]
+  ],
+  "fl": "edinburgh.tokyo"
  },
  "とんかつ にいむら 本店": {
   "ig": "tonkatsuniimura",
@@ -3477,7 +3495,8 @@ const LIVE=true,MAPKEY='',PV={
   "tt": [
    "tabilog_nomad",
    "7604457339596360967"
-  ]
+  ],
+  "fb": "asakusaumezono1854"
  },
  "刀剣博物館": {
   "tt": [
