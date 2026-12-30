@@ -6,7 +6,7 @@ Run by MICHINARI Inc. (株式会社MICHINARI), Japan. The text is written by AI 
 
 - Every guide shows its date, and every place shows a "Checked" date. When a price or opening time changes, we update the text and the date together.
 - Languages: English (/en/), Japanese (/ja/), Korean (/ko/), Traditional Chinese (/zh-tw/), Simplified Chinese (/zh-cn/). Replace /en/ in any address below.
-- Last updated: 2026-12-30
+- Last updated: 2026-12-31
 
 ## Start here
 
@@ -16,7 +16,7 @@ Run by MICHINARI Inc. (株式会社MICHINARI), Japan. The text is written by AI 
 
 ## Nightlife: bars, clubs and shisha
 
-- [5 shisha lounges in Ueno, Asakusa, Akihabara and Ryogoku, compared](https://maptokyo.com/en/ueno-asakusa-shisha/): Five places to stop after sightseeing. Two in Ueno open at noon, and one in Asakusa opens at 9:00. (Updated 2026-12-30)
+- [5 shisha lounges in Ueno, Asakusa, Akihabara and Ryogoku, compared](https://maptokyo.com/en/ueno-asakusa-shisha/): Five places to stop after sightseeing. Two in Ueno open at noon, and one in Asakusa opens at 9:00. (Updated 2026-12-31)
 - [5 shisha lounges in Ikebukuro and Roppongi, open late and compared](https://maptokyo.com/en/ikebukuro-roppongi-shisha/): Four of the five stay open until 5:00 or later. Kemurihonoka lists every price: ¥1,980 per shisha plus a ¥550 seat charge. (Updated 2026-12-30)
 - [7 Shibuya clubs compared by music, entry price and dress code](https://maptokyo.com/en/shibuya-clubs/): For a first night, TK NIGHTCLUB is easy to try, from ¥500 for men and ¥300 for women on weekdays. LAUREL TOKYO advertises free entry for foreigners. (Updated 2026-12-30)
 - [2 clubs in Ginza: prices and how to get into RAISE and Zouk Tokyo](https://maptokyo.com/en/ginza-clubs/): RAISE TOKYO is closest to the station and lists its prices in advance. If you choose by DJ, check the Zouk Tokyo schedule too. (Updated 2026-12-27)
