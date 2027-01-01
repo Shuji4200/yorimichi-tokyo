@@ -6,8 +6,8 @@
   "workers_dev": false,
   "preview_urls": false,
   "routes": [{ "pattern": "maptokyo.com", "custom_domain": true }, { "pattern": "www.maptokyo.com", "custom_domain": true }],
-  // /api/ だけ worker.js が答える。ほかのページは今までどおりファイルをそのまま出す
-  "assets": { "directory": "./public", "binding": "ASSETS", "not_found_handling": "404-page", "run_worker_first": ["/api/*"] },
+  // ページは worker.js が先に見て、www と http だけ正しい住所へ送る。写真、地図、プログラムはファイルをそのまま出す
+  "assets": { "directory": "./public", "binding": "ASSETS", "not_found_handling": "404-page", "run_worker_first": ["/*", "!/photos/*", "!/map/*", "!/app.js", "!/app.css"] },
   "durable_objects": { "bindings": [{ "name": "LIKES", "class_name": "Likes" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Likes"] }]
 }

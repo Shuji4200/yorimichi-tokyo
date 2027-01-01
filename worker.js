@@ -40,6 +40,11 @@ export class Likes extends DurableObject {
 export default {
   async fetch(req, env, ctx) {
     const u = new URL(req.url);
+    // www や http で来た人と検索エンジンを、https://maptokyo.com の同じページへ送る（検索の評価を1つにまとめる）
+    if (u.hostname === "www.maptokyo.com" || (u.hostname === "maptokyo.com" && u.protocol === "http:")) {
+      u.hostname = "maptokyo.com"; u.protocol = "https:"; u.port = "";
+      return Response.redirect(u.href, 301);
+    }
     if (!u.pathname.startsWith("/api/")) return env.ASSETS.fetch(req);
     const box = () => env.LIKES.get(env.LIKES.idFromName("all"));
     try {
